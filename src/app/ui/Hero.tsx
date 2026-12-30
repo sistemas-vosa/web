@@ -74,7 +74,7 @@ export default function Hero() {
             (window.location.hostname.endsWith("vosa.com.ar") || window.location.hostname === "localhost")
         ) {
             setIframeSrc(
-                "https://ecommerce.centraldepasajes.com.ar/agenciaframe.aspx?Token=C22TQeAa5%2BQ%2BOA6kFwavSXDleWuYm6XQjH9s3%2F3J%2BNI%3D&age=vos",
+                "https://ecommerce.centraldepasajes.com.ar/agenciaframe.aspx?Token=C22TQeAa5%2bR4Tnspv7OoaUiY5SbiATPmcBGn5%2bP5Wsk%3d&age=vos",
             )
         }
     }, [])
